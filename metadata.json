@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Intent Hub",
+  "description": "A slick, intent-centric multi-chain asset platform for seamless trading of BTC, ETH, and SOL, powered by Gemini for intelligent intent resolution and market insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
